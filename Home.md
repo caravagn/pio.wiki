@@ -43,11 +43,22 @@ The output (in my RStudio) will look like this
 
 ## Example: other prints
 
-You can a "title", which is surrounded by dash symbols. You can plot a pair "string val". You can use a display function that tries to convert its input to a ``tibble``, and exploit its print functions.
+You have a few functions to use. In what follows we cannot render the colour, but I swear it is there.
+* print a "title", which will be wrapped with '-'
+
+```R
+> pio::pioTit("Some cool computation")
+
+---------------------
+Some cool computation
+---------------------
+```
+* print a string/ value with ``pioStr``;
+* use a display function ``pioDisp`` that tries to convert its input to a ``tibble``, and exploit its tibble's functions (which are already cool).
 
 ## Changing colour codes
 
-`pio` uses R's options to decide which colours should be used:
+`pio` uses R's options to understand which colours should be used. Everybody can set this to create his favourite colour combinations.
 
 * `pio.header_bg_colour` is the background colour of the header, default is ``crayon::bgBlue``;
 * `pio.header_fg_colour` is the foreground colour of the header, default is ``crayon::white``;
