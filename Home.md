@@ -32,8 +32,8 @@ myFun = function(x, y, z, w, ...) {
       ),
       prefix = '\t-')
 
+   ... still the juicy bits ...
 
-   return(1234)
  }
 ```
 
